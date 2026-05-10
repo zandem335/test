@@ -1,0 +1,248 @@
+/* ===== GLOBAL ===== */
+
+body{
+    background:#0f172a !important;
+    color:#fff !important;
+    font-family:Inter,sans-serif !important;
+}
+
+/* ===== MAIN LAYOUT ===== */
+
+.l-main-container{
+    max-width:1600px;
+    margin:auto;
+    padding:32px;
+    gap:32px;
+}
+
+.l-sidebar{
+    background:rgba(255,255,255,.06) !important;
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:28px;
+    padding:24px !important;
+}
+
+.l-content{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:28px;
+}
+
+/* ===== ROOM CARD ===== */
+
+.b-result-item{
+    background:rgba(255,255,255,.05) !important;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:32px !important;
+    overflow:hidden;
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.35);
+    transition:.3s ease;
+}
+
+.b-result-item:hover{
+    transform:translateY(-4px);
+    box-shadow:
+        0 30px 80px rgba(0,0,0,.45);
+}
+
+.b-result-item__main-info{
+    display:grid !important;
+    grid-template-columns:420px 1fr;
+    gap:32px;
+    padding:24px;
+}
+
+/* ===== IMAGES ===== */
+
+.b-result-item__images{
+    border-radius:24px;
+    overflow:hidden;
+}
+
+.fotorama__stage{
+    border-radius:24px !important;
+    overflow:hidden;
+}
+
+.fotorama__img{
+    object-fit:cover;
+}
+
+/* ===== TITLES ===== */
+
+.b-result-item__name{
+    font-size:34px !important;
+    font-weight:700 !important;
+    line-height:1.1;
+    color:#fff !important;
+}
+
+.b-result-item__description{
+    color:rgba(255,255,255,.72) !important;
+    line-height:1.7;
+    font-size:15px;
+}
+
+/* ===== SERVICES ===== */
+
+.b-result-item__services{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:20px;
+}
+
+.b-result-item__services-item{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:14px;
+    padding:10px;
+}
+
+/* ===== TARIFF BLOCK ===== */
+
+.b-result-item__tariff{
+    border-top:1px solid rgba(255,255,255,.08);
+    padding:24px !important;
+    background:rgba(0,0,0,.15);
+}
+
+/* ===== PRICE ===== */
+
+.amount{
+    font-size:42px !important;
+    font-weight:800 !important;
+    color:#fff;
+}
+
+/* ===== BUTTON ===== */
+
+.s-btn--primary,
+.s-btn-book{
+    height:56px !important;
+    border:none !important;
+    border-radius:18px !important;
+    background:linear-gradient(
+        135deg,
+        #7c3aed,
+        #2563eb
+    ) !important;
+    color:#fff !important;
+    font-size:15px !important;
+    font-weight:700 !important;
+    padding:0 28px !important;
+    transition:.25s ease;
+    box-shadow:
+        0 10px 30px rgba(37,99,235,.35);
+}
+
+.s-btn--primary:hover,
+.s-btn-book:hover{
+    transform:translateY(-2px);
+    box-shadow:
+        0 18px 50px rgba(37,99,235,.45);
+}
+
+/* ===== FILTERS ===== */
+
+.b-filter{
+    background:rgba(255,255,255,.04);
+    border-radius:18px;
+    padding:18px;
+    margin-bottom:18px;
+    border:1px solid rgba(255,255,255,.06);
+}
+
+.b-filter__title{
+    color:#fff !important;
+    font-size:18px;
+    font-weight:700;
+    margin-bottom:16px;
+}
+
+/* ===== INPUTS ===== */
+
+.b-select-ghost,
+.select2-selection,
+input{
+    background:rgba(255,255,255,.06) !important;
+    border:1px solid rgba(255,255,255,.08) !important;
+    color:#fff !important;
+    border-radius:14px !important;
+}
+
+/* ===== CHECKBOX ===== */
+
+.b-checkbox label{
+    color:rgba(255,255,255,.82) !important;
+}
+
+/* ===== TOP PROGRESS ===== */
+
+.l-progress{
+    background:#111827 !important;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.l-progress span{
+    color:#fff !important;
+}
+
+/* ===== BADGES ===== */
+
+.b-badge{
+    background:#ef4444 !important;
+    color:#fff !important;
+    border-radius:999px;
+    padding:8px 14px;
+    font-weight:700;
+}
+
+/* ===== MOBILE ===== */
+
+@media(max-width:1100px){
+
+    .b-result-item__main-info{
+        grid-template-columns:1fr !important;
+    }
+
+    .l-main-container{
+        padding:16px;
+    }
+
+    .b-result-item{
+        border-radius:24px !important;
+    }
+
+    .amount{
+        font-size:32px !important;
+    }
+}
+
+/* ===== TEST EXTREME ===== */
+
+.l-footer{
+    display:none !important;
+}
+
+/* ===== DATEPICKER ===== */
+
+.ui-datepicker{
+    background:#111827 !important;
+    border:none !important;
+    border-radius:20px !important;
+    padding:16px;
+    color:#fff !important;
+}
+
+.ui-datepicker-calendar td a{
+    background:transparent !important;
+    color:#fff !important;
+    border-radius:12px;
+}
+
+.ui-datepicker-current-day a{
+    background:#2563eb !important;
+}
